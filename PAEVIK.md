@@ -24,3 +24,17 @@ B: Robin Pajula
 - Django ühendub MySQL-iga kasutajaga `labbook_user`.
 
 ## B selgitus: MySQL ja Django ühendamine
+
+## Miks monoliit, mitte mikroteenused? (3 kuni 5 lauset)
+
+## Päringu teekond praegu
+
+## Päringu teekond pärast ORM-i kasutuselevõttu
+
+## Katsed (ennustus, muudatus, tulemus, selgitus, taastamine)
+
+### 1. INSTALLED_APPS
+
+### 2. URL-i eemaldamine
+
+### 3. Olematu URL
