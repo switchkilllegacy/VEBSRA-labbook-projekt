@@ -5,8 +5,8 @@
 - [x] MySQL-teenus töötab; labbook_user pääseb labbook andmebaasi.
 - [x] Django ühenduse päring kinnitab õiget andmebaasi ja kasutajat.
 - [x] Migratsioonid on rakendatud MySQL-is.
-- [ ] Avaleht / tagastab HTTP 200.
-- [ ] Olematu /puuduv tagastab HTTP 404.
+- [x] Avaleht / tagastab HTTP 200.
+- [x] Olematu /puuduv tagastab HTTP 404.
 - [ ] Kolm ennustuskatset on tehtud ja tööseis taastatud.
 - [x] .env ei ole Gitiga jälgitav, .env.example on olemas.
 - [x] requirements.txt sisaldab Django, mysqlclient ja python-dotenv.
