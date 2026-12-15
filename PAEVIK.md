@@ -7,7 +7,7 @@ B: Robin Pajula
 
 | kuupäev    | tegevus                                | driver | navigator | kes kontrollis | tulemus |
 | ---------- | -------------------------------------- | ------ | --------- | -------------- | ------- |
-| 10.12.2026 | projekti, MySQL-i ja GitHubi seadistus | A      | puudus    |                |         |
+| 10.12.2026 | projekti, MySQL-i ja GitHubi seadistus | A      | puudus    | robin          | õnnestus|
 
 ## A selgitus: MySQL ja Django ühendamine
 
@@ -34,6 +34,8 @@ B: Robin Pajula
 ## Katsed (ennustus, muudatus, tulemus, selgitus, taastamine)
 
 ### 1. INSTALLED_APPS
+
+
 
 ### 2. URL-i eemaldamine
 
