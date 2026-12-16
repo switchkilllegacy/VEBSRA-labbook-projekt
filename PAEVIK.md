@@ -57,9 +57,11 @@ flowchart LR
     B[Brauser] -->|GET| C["config/urls.py<br/>URL-i suunamine"]
     C --> D["rakenduse urls.py<br/>URL-i suunamine"]
     D --> E["views.py<br/>HTTP-vastuse koostamine"]
-    E <--> F["Django ORM<br/>päring Pythonis"]
-    F <--> G[("MySQL<br/>andmed")]
-    E -->|HTTP-vastus, HTML-mall| B
+    E -->|päring| F["Django ORM"]
+    F -->|SQL| G["MySQL"]
+    G -->|andmed| F
+    F -->|andmed| E
+    E -->|HTTP-vastus| B
 ```
 
 - URL-ide failid suunavad päringu õigele vaatele.
