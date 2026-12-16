@@ -4,6 +4,8 @@ Kooli ruumide ja IT vahendite broneerimise rakendus. Praegu on valmis tehniline 
 
 ## Käivitamine
 
+Vajalik on Python 3.11 või uuem (testitud versiooniga 3.12).
+
 Loo MySQL-is andmebaas `labbook` ja kasutaja `labbook_user`, seejärel:
 
 ```

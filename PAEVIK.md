@@ -100,6 +100,22 @@ flowchart LR
 ![Avaleht töötab](docs/pildid/avaleht.png)
 ![Olematu URL annab 404](docs/pildid/puuduv-404.png)
 
+## Olulised kontrollid
+
+- `python -m django --version` näitas versiooni 5.2.20.
+- `systemctl is-active mysql` näitas `active`.
+- Django ühenduse päring `SELECT DATABASE(), CURRENT_USER()` andis tulemuse `('labbook', 'labbook_user@localhost')`.
+- `python manage.py showmigrations` näitas Django sisseehitatud rakenduste migratsioone märgiga `[X]` ja rakenduse `core` kohta `(no migrations)`.
+- `python manage.py check` ei näidanud probleeme.
+- `git ls-files .env .env.example` näitas ainult `.env.example`, seega `.env` ei ole Gitis.
+
+## Ilmnenud probleemid ja lahendused
+
+- Probleem: `python3 -m venv .venv` ebaõnnestus, sest `ensurepip` puudus. Lahendus: paigaldasime paketi `python3.12-venv` ja lõime keskkonna uuesti.
+- Probleem: `.env` failis oli kirjaviga `DJANGGO_SECRET_KEY` ja salajane võti oli liiga lühike. Lahendus: parandasime nime ja genereerisime võtme käsuga `get_random_secret_key`.
+- Probleem: B arvutis oli Ubuntu 22.04 ja Python 3.10, kuid `requirements.txt` sisaldab paketti `asgiref==3.13.0`, mis nõuab Python 3.11 või uuemat. Lahendus: B paigaldas Python 3.12 ja lõi uue `.venv` keskkonna.
+- Probleem: B terminalis ilmus prompti ette kaks korda `(.venv)`. Lahendus: see on ainult välimus, töö ei mõjutanud, seega jätsime nii.
+
 ## Vasta oma sõnadega
 
 ### 1. Miks ei tähenda eraldi MySQL-server mikroteenust?
