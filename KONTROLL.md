@@ -7,10 +7,10 @@
 - [x] Migratsioonid on rakendatud MySQL-is.
 - [x] Avaleht / tagastab HTTP 200.
 - [x] Olematu /puuduv tagastab HTTP 404.
-- [ ] Kolm ennustuskatset on tehtud ja tööseis taastatud.
+- [x] Kolm ennustuskatset on tehtud ja tööseis taastatud.
 - [x] .env ei ole Gitiga jälgitav, .env.example on olemas.
 - [x] requirements.txt sisaldab Django, mysqlclient ja python-dotenv.
-- [ ] PAEVIK.md, pildid ja arhitektuuriskeem on lisatud.
+- [x] PAEVIK.md, pildid ja arhitektuuriskeem on lisatud.
 - [ ] Git commit on tehtud ja tööpuu puhas.
 - [x] Projekt on GitHubis; üksinda töötades enda, paaris töötades ühises repositooriumis.
 - [ ] Paaristöö korral mõlemad liikmed kloonisid/käivitasid projekti oma masinas.
